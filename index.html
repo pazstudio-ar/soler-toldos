@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soler Toldos y Cortinas Roller · Wilde, Avellaneda</title>
+<meta name="description" content="Toldos y cortinas roller a medida en Wilde, Avellaneda. Medimos, fabricamos e instalamos. Pedí tu presupuesto por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+:root{--rojo:#D7262E;--rojo2:#B01D24;--carbon:#1F1F21;--piedra:#6E6E70;--claro:#F3F3F1;--blanco:#fff;--t:'Archivo',system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:400 1.05rem/1.6 var(--t);color:var(--carbon);background:var(--blanco)}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--rojo);outline-offset:3px}
+.envolver{width:min(1140px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--t);font-stretch:125%;font-weight:850;line-height:1;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(2rem,5.4vw,3.4rem)}
+.bajada{max-width:56ch;color:var(--piedra);margin:14px 0 0}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;font:800 1rem var(--t);text-decoration:none;border:0;cursor:pointer;background:var(--rojo);color:#fff;transition:background .2s}
+.btn:hover{background:var(--rojo2)}
+.btn svg{width:22px;height:22px;flex:none}
+
+/* toldo: franja a rayas con borde ondulado */
+.toldo{position:relative;height:64px;background:repeating-linear-gradient(90deg,var(--rojo) 0 48px,#fff 48px 96px);box-shadow:inset 0 -6px 0 rgba(0,0,0,.08)}
+.toldo::after{content:"";position:absolute;left:0;right:0;top:100%;height:22px;
+  background:radial-gradient(circle at 24px 0,var(--rojo) 23px,transparent 24px) 0 0/96px 22px repeat-x,
+             radial-gradient(circle at 72px 0,#fff 23px,transparent 24px) 0 0/96px 22px repeat-x;
+  filter:drop-shadow(0 6px 6px rgba(0,0,0,.12))}
+.toldo .barra{position:absolute;inset:0 0 auto;height:8px;background:var(--carbon)}
+@media(prefers-reduced-motion:no-preference){
+  .toldo{transform-origin:top;animation:abrir .9s cubic-bezier(.2,.8,.2,1) both}
+  @keyframes abrir{from{transform:scaleY(.2);opacity:.4}to{transform:none;opacity:1}}
+}
+
+/* cabecera */
+.cab{background:var(--carbon);color:#fff}
+.cab .envolver{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.marca{text-decoration:none;line-height:1}
+.marca b{display:block;font-stretch:125%;font-weight:900;font-size:1.7rem;letter-spacing:.08em}
+.marca small{font-size:.74rem;letter-spacing:.14em;color:#C9C9CB;font-weight:600}
+.wa-ico{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#25D366;color:#fff}
+.wa-ico svg{width:26px;height:26px}
+
+/* hero */
+.hero{padding:70px 0 80px;background:var(--claro)}
+.hero-grid{display:grid;gap:40px;align-items:center}
+@media(min-width:900px){.hero-grid{grid-template-columns:1.05fr .95fr}}
+.hero h1{font-size:clamp(2.8rem,8vw,5.6rem)}
+.hero p{max-width:42ch;font-size:1.15rem;color:var(--piedra);margin:22px 0 28px}
+.hero-foto{position:relative}
+.hero-foto img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-foto .dato{position:absolute;left:-14px;bottom:-14px;background:var(--carbon);color:#fff;padding:14px 18px;font-weight:700;line-height:1.3}
+.hero-foto .dato b{display:block;font-stretch:125%;font-size:1.5rem;color:#fff}
+@media(max-width:520px){.hero-foto .dato{left:0;bottom:-14px}}
+.sellos{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0;padding:0;list-style:none;font-weight:700;font-size:.95rem}
+.sellos li::before{content:"";display:inline-block;width:10px;height:10px;background:var(--rojo);margin-right:8px}
+
+/* productos */
+.productos{padding:90px 0}
+.prod-grid{display:grid;gap:18px;margin-top:36px}
+@media(min-width:700px){.prod-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1040px){.prod-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.prod{background:var(--claro)}
+.prod img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.prod div{padding:18px 18px 22px}
+.prod h3{font-size:1.25rem;margin-bottom:8px}
+.prod p{margin:0;color:var(--piedra);font-size:.96rem}
+
+/* pasos */
+.pasos{background:var(--carbon);color:#fff;padding:90px 0}
+.pasos h2{color:#fff}
+.pasos ol{list-style:none;margin:36px 0 0;padding:0;display:grid;gap:22px;counter-reset:p}
+@media(min-width:800px){.pasos ol{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.pasos li{counter-increment:p;border-top:3px solid var(--rojo);padding-top:16px}
+.pasos li::before{content:counter(p);display:block;font-stretch:125%;font-weight:900;font-size:2.4rem;color:var(--rojo);line-height:1;margin-bottom:10px}
+.pasos b{display:block;font-size:1.1rem;margin-bottom:4px}
+.pasos span{color:#C9C9CB;font-size:.96rem}
+
+/* presupuesto */
+.presu{padding:90px 0;background:var(--claro)}
+.presu-grid{display:grid;gap:34px}
+@media(min-width:960px){.presu-grid{grid-template-columns:.8fr 1.2fr;align-items:start}}
+.form{background:#fff;padding:26px;display:grid;gap:18px}
+.form fieldset{border:0;margin:0;padding:0}
+.form legend,.form label.t{display:block;font-weight:800;margin-bottom:8px}
+.op{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.op label{position:relative;cursor:pointer;display:block}
+.op input{position:absolute;opacity:0;width:1px;height:1px;min-height:0;margin:0}
+.op span{display:flex;align-items:center;min-height:52px;padding:10px 14px;border:2px solid #DADADB;font-weight:700;font-size:.95rem;line-height:1.25;transition:border-color .15s,background .15s}
+.op input:checked + span{border-color:var(--rojo);background:#FDECEC}
+.op input:focus-visible + span{outline:3px solid var(--rojo);outline-offset:2px}
+.dos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.form input[type=text],.form input[type=number]{width:100%;padding:13px 14px;border:2px solid #DADADB;font:500 1rem var(--t)}
+.form small{display:block;color:var(--piedra);margin-top:6px}
+.form .btn{justify-content:center;width:100%}
+
+/* trabajos */
+.trabajos{padding:90px 0}
+.galeria{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:36px}
+@media(min-width:800px){.galeria{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.galeria img{width:100%;aspect-ratio:1;object-fit:cover}
+
+/* reseñas */
+.dicen{padding:0 0 90px}
+.citas{display:grid;gap:16px;margin-top:30px}
+@media(min-width:800px){.citas{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.citas figure{margin:0;padding:26px;background:var(--claro);border-left:5px solid var(--rojo)}
+.citas blockquote{margin:0;font-size:1.15rem;line-height:1.45;font-weight:600}
+.citas figcaption{margin-top:12px;color:var(--piedra);font-size:.92rem}
+
+/* donde */
+.donde{background:var(--claro);padding:90px 0}
+.donde-grid{display:grid;gap:34px;margin-top:34px}
+@media(min-width:900px){.donde-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.estado-hoy{display:inline-flex;align-items:center;gap:10px;margin:0 0 18px;padding:9px 16px;background:#fff;font-weight:800}
+.estado-hoy i{width:10px;height:10px;border-radius:50%;background:#2E9E6B;box-shadow:0 0 0 4px rgba(46,158,107,.18)}
+.estado-hoy.cerrado i{background:var(--piedra);box-shadow:none}
+.semana{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:0;padding:0;list-style:none}
+.semana li{display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 4px;background:#fff;text-align:center}
+.semana b{font-stretch:125%;font-weight:900;font-size:1.15rem}
+.semana span{font-size:.8rem;line-height:1.25;color:var(--piedra)}
+.semana li.no{opacity:.45}
+.semana li.hoy{background:var(--carbon);color:#fff}
+.semana li.hoy span{color:#C9C9CB}
+.dir{margin:22px 0 0;font-weight:700}
+.dir span{display:block;font-weight:400;color:var(--piedra)}
+.mapa{width:100%;min-height:340px;height:100%;border:0}
+
+footer{background:var(--carbon);color:#C9C9CB;padding:30px 0;font-size:.92rem}
+footer .envolver{display:flex;flex-wrap:wrap;gap:14px 30px;justify-content:space-between;align-items:center}
+footer b{color:#fff;font-stretch:125%;letter-spacing:.08em}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="cab"><div class="envolver">
+  <a class="marca" href="#"><b>SOLER</b><small>TOLDOS Y CORTINAS ROLLER</small></a>
+  <a class="wa-ico" href="https://wa.me/5491130976988?text=Hola!%20Quer%C3%ADa%20consultar%20por%20un%20presupuesto." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C8.9 3 3.1 8.78 3.1 15.9c0 2.28.6 4.5 1.73 6.45L3 29l6.83-1.79a12.9 12.9 0 0 0 6.2 1.58h.01c7.13 0 12.93-5.79 12.93-12.9S23.17 3 16.04 3Zm0 23.6h-.01a10.7 10.7 0 0 1-5.46-1.5l-.39-.23-4.05 1.06 1.08-3.95-.26-.4a10.66 10.66 0 0 1-1.64-5.68c0-5.9 4.82-10.71 10.74-10.71 5.92 0 10.73 4.8 10.73 10.71 0 5.9-4.82 10.7-10.74 10.7Zm5.89-8.02c-.32-.16-1.91-.94-2.2-1.05-.3-.1-.51-.16-.73.16-.21.32-.83 1.05-1.02 1.26-.19.21-.38.24-.7.08-.32-.16-1.36-.5-2.59-1.6-.96-.85-1.6-1.9-1.79-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.1-.21.05-.4-.03-.56-.08-.16-.73-1.75-1-2.4-.26-.62-.53-.54-.73-.55h-.62c-.21 0-.56.08-.86.4-.29.32-1.12 1.1-1.12 2.68 0 1.58 1.15 3.1 1.31 3.32.16.21 2.26 3.44 5.47 4.83.77.33 1.36.53 1.83.68.77.24 1.47.21 2.02.13.62-.09 1.91-.78 2.18-1.53.27-.75.27-1.4.19-1.53-.08-.13-.29-.21-.61-.37Z"/></svg></a>
+</div></header>
+<div class="toldo" aria-hidden="true"><div class="barra"></div></div>
+
+<section class="hero">
+  <div class="envolver hero-grid">
+    <div>
+      <h1>Sombra a medida para tu casa.</h1>
+      <p>Toldos y cortinas roller en Wilde. Vamos a medir, los fabricamos y los instalamos, con buenos precios y en el tiempo que te decimos.</p>
+      <a class="btn" href="#presupuesto"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C8.9 3 3.1 8.78 3.1 15.9c0 2.28.6 4.5 1.73 6.45L3 29l6.83-1.79a12.9 12.9 0 0 0 6.2 1.58h.01c7.13 0 12.93-5.79 12.93-12.9S23.17 3 16.04 3Zm0 23.6h-.01a10.7 10.7 0 0 1-5.46-1.5l-.39-.23-4.05 1.06 1.08-3.95-.26-.4a10.66 10.66 0 0 1-1.64-5.68c0-5.9 4.82-10.71 10.74-10.71 5.92 0 10.73 4.8 10.73 10.71 0 5.9-4.82 10.7-10.74 10.7Zm5.89-8.02c-.32-.16-1.91-.94-2.2-1.05-.3-.1-.51-.16-.73.16-.21.32-.83 1.05-1.02 1.26-.19.21-.38.24-.7.08-.32-.16-1.36-.5-2.59-1.6-.96-.85-1.6-1.9-1.79-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.1-.21.05-.4-.03-.56-.08-.16-.73-1.75-1-2.4-.26-.62-.53-.54-.73-.55h-.62c-.21 0-.56.08-.86.4-.29.32-1.12 1.1-1.12 2.68 0 1.58 1.15 3.1 1.31 3.32.16.21 2.26 3.44 5.47 4.83.77.33 1.36.53 1.83.68.77.24 1.47.21 2.02.13.62-.09 1.91-.78 2.18-1.53.27-.75.27-1.4.19-1.53-.08-.13-.29-.21-.61-.37Z"/></svg>Pedí tu presupuesto</a>
+      <ul class="sellos" style="margin-top:26px"><li>Trabajos a medida</li><li>Asesoramiento personalizado</li><li>Cumplimos los tiempos</li></ul>
+    </div>
+    <div class="hero-foto">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TjZvNrJa85pNYwMGAPV19Qz6v1LaGWm6PSl_G3DANzZf004CQji_0beTxXEdohttAQecGfPQUdhU_0i91WQk33pZqubGFwpAxaobN57W7PblmCZMDzF-JFXDxHatlBZESdMo99-A=w1100-h825-k-no" alt="Toldo retráctil sobre un patio con jardín">
+      <div class="dato"><b>Toldos + roller</b>Wilde · Avellaneda y zona sur</div>
+    </div>
+  </div>
+</section>
+
+<section class="productos" id="productos">
+  <div class="envolver">
+    <h2>Lo que hacemos</h2>
+    <p class="bajada">Cada trabajo se hace a medida de tu espacio, con telas de primera calidad.</p>
+    <div class="prod-grid">
+      <article class="prod"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S9L0ILqwL4v15dA33hWw19jtE6pRRRMluZ7N5kQUEIxXAV1fyC-HktIJwKi4mp2Z4TPwISaspKCpZXn3i9-6KibB4ka8RSUT8IT9tS9nQsDA9K4AXiYxJErs5AzLs0rW2uYgjECA=w700-h525-k-no" alt="Toldo de brazos extensibles visto desde abajo" loading="lazy"><div><h3>Toldos retráctiles</h3><p>De brazos extensibles, para patios, terrazas y balcones. Los abrís cuando hay sol y los guardás cuando no.</p></div></article>
+      <article class="prod"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T_r8GD3ytXAIk1U8YPUaN8k10ma2CFP4bTVXpNQBZ38vcUe53mgR5LxUlwPs8LmbYSkgT5OSd1PDCLG9YgCMJ4XyvrqjOaF4yFXGrdm7w3HrRx9FILDEeTR_MwpIoapXO6OyTH=w700-h525-k-no" alt="Toldo fijo rojo sobre una ventana" loading="lazy"><div><h3>Toldos fijos</h3><p>Con estructura diseñada a medida, para ventanas, frentes y locales. Tela acrílica que no destiñe.</p></div></article>
+      <article class="prod"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SIpYL6_guNvQZ-XIT3pNoEggMUSQ1fLKE3OKuF3lj5MTQRSsNVmERCAAL3TgTcWhDFbwZNX1o_2TibcXNzRsBzZLiFUdVjD1cxJIlExxcxENsep2M-h4ILPCz7mH18VDAgyacnlQ=w700-h525-k-no" alt="Cortinas roller en un living" loading="lazy"><div><h3>Cortinas roller</h3><p>Blackout para dormir a oscuras o sunscreen para filtrar el sol sin perder la vista.</p></div></article>
+      <article class="prod"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TmfgE9VlYhzHsv-7agd1Sp5kYCkJ5k21dNcf5MGfNZjFTPdCnm_lot2-gdSHp3ZV_Y725V9dZcTaU3f8OGkdUIa8bs4Oo8J5vbGMNHvC9sfqptfJFqQtUH3zNHmY_EnbTT9yHufLKod4E=w700-h525-k-no" alt="Cortinas en un ventanal" loading="lazy"><div><h3>Cortinas para ventanales</h3><p>Soluciones para ventanales grandes y puertas balcón, en el color y la tela que elijas.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="pasos">
+  <div class="envolver">
+    <h2>Así trabajamos</h2>
+    <ol>
+      <li><b>Nos escribís</b><span>Contanos qué necesitás y dónde. Si tenés una foto del lugar, mejor.</span></li>
+      <li><b>Vamos a medir</b><span>Coordinamos un día, vemos el espacio y te asesoramos.</span></li>
+      <li><b>Lo fabricamos</b><span>Hacemos tu toldo o cortina a medida, con la tela que elegiste.</span></li>
+      <li><b>Lo instalamos</b><span>En la fecha acordada, prolijo y listo para usar.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="presu" id="presupuesto">
+  <div class="envolver presu-grid">
+    <div>
+      <h2>Pedí tu presupuesto</h2>
+      <p class="bajada">Completá lo que sepas y nos llega por WhatsApp con todo listo. Si no sabés las medidas, no pasa nada: vamos a medir nosotros.</p>
+    </div>
+    <form class="form" id="form-presu">
+      <fieldset><legend>¿Qué necesitás?</legend>
+        <div class="op">
+          <label><input type="radio" name="que" value="un toldo retráctil" checked><span>Toldo retráctil</span></label>
+          <label><input type="radio" name="que" value="un toldo fijo"><span>Toldo fijo</span></label>
+          <label><input type="radio" name="que" value="cortinas roller"><span>Cortinas roller</span></label>
+          <label><input type="radio" name="que" value="asesoramiento, no sé bien qué me conviene"><span>No sé, quiero asesoramiento</span></label>
+        </div>
+      </fieldset>
+      <fieldset><legend>¿Dónde va?</legend>
+        <div class="op">
+          <label><input type="radio" name="donde" value="un patio o terraza" checked><span>Patio o terraza</span></label>
+          <label><input type="radio" name="donde" value="un balcón"><span>Balcón</span></label>
+          <label><input type="radio" name="donde" value="ventanas"><span>Ventanas</span></label>
+          <label><input type="radio" name="donde" value="un local o comercio"><span>Local o comercio</span></label>
+        </div>
+      </fieldset>
+      <div>
+        <label class="t">Medidas aproximadas (opcional)</label>
+        <div class="dos"><input type="text" id="ancho" inputmode="decimal" placeholder="Ancho, ej: 3 m" aria-label="Ancho"><input type="text" id="alto" inputmode="decimal" placeholder="Alto o salida" aria-label="Alto o salida"></div>
+      </div>
+      <div class="dos">
+        <div><label class="t" for="nombre">Tu nombre</label><input type="text" id="nombre" autocomplete="given-name" placeholder="Ej: Laura"></div>
+        <div><label class="t" for="zona">Barrio</label><input type="text" id="zona" placeholder="Ej: Wilde"></div>
+      </div>
+      <button class="btn" type="submit"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C8.9 3 3.1 8.78 3.1 15.9c0 2.28.6 4.5 1.73 6.45L3 29l6.83-1.79a12.9 12.9 0 0 0 6.2 1.58h.01c7.13 0 12.93-5.79 12.93-12.9S23.17 3 16.04 3Zm0 23.6h-.01a10.7 10.7 0 0 1-5.46-1.5l-.39-.23-4.05 1.06 1.08-3.95-.26-.4a10.66 10.66 0 0 1-1.64-5.68c0-5.9 4.82-10.71 10.74-10.71 5.92 0 10.73 4.8 10.73 10.71 0 5.9-4.82 10.7-10.74 10.7Zm5.89-8.02c-.32-.16-1.91-.94-2.2-1.05-.3-.1-.51-.16-.73.16-.21.32-.83 1.05-1.02 1.26-.19.21-.38.24-.7.08-.32-.16-1.36-.5-2.59-1.6-.96-.85-1.6-1.9-1.79-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.1-.21.05-.4-.03-.56-.08-.16-.73-1.75-1-2.4-.26-.62-.53-.54-.73-.55h-.62c-.21 0-.56.08-.86.4-.29.32-1.12 1.1-1.12 2.68 0 1.58 1.15 3.1 1.31 3.32.16.21 2.26 3.44 5.47 4.83.77.33 1.36.53 1.83.68.77.24 1.47.21 2.02.13.62-.09 1.91-.78 2.18-1.53.27-.75.27-1.4.19-1.53-.08-.13-.29-.21-.61-.37Z"/></svg>Enviar por WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<section class="trabajos" id="trabajos">
+  <div class="envolver">
+    <h2>Trabajos realizados</h2>
+    <div class="galeria">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RwLKm2usqVbLBmZnwuYwbRKw47lDKvyQFj6pyBhzF0X7ck3VR5gOwZCsaduFYDrJLfZYsUY3rMpVkwoOHbq1xR-pfZ2EfA06Goog23lgyOLQrdI2RASGGhMZdyYuApd3YsUV7Ybg=w600-h600-k-no" alt="Toldo verde con volado en un frente" loading="lazy">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Se9Q_mVmIYcbXJJvMbc4klktsONYBDlYFm2MODPD4T3C72Ejc6nXCzZeNBQ6rUxiUgWIFKmncHe_CW3tePRi3rnQ2c6zte4Yohxao8YXvQB932xSGxkAJpDaWhaASRwPL0UcU=w600-h600-k-no" alt="Toldo a rayas verdes y blancas" loading="lazy">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QyU0_SOWvfC08n0xnhRM6gFtodlyBvy5Vd5I7FDoCg15QZ4_aGb130Pk6oG6np_XRKnZzdoHYVSEwK_9cfrjsZhHRE2xTlVO4wrIbvKUD047bpF8bILXNfMkp3xEmP4UYCcjZ3aA=w600-h600-k-no" alt="Toldo a rayas visto desde abajo" loading="lazy">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T3cr4KDuDENYs2Y8NELMA-Mz4uyKIWHPrdM4M9gdk695aCjK74--qCRbqHX6iBztRyAHNeyb64vC0g3pj-r_snXyFBunkrIJjc6daGM_1sNFoC_fA3J11fBl-qgXWaZwcyjGBVPw=w600-h600-k-no" alt="Balcón con toldo" loading="lazy">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QguDn_kyBr1p5Y7ILqF-10rGc9162ZWfbCNWJKzTRF1DW9rIjE8vWRE1OpU8VE2WUcAUegoUa3OvTTb7BVk3pp-vJRg0ldEHNe9uSOhYgG4_CTwKGfEKaKik-7xy-bDj4-ZDQ43A=w600-h600-k-no" alt="Tela a rayas blanco y negro" loading="lazy">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TjZvNrJa85pNYwMGAPV19Qz6v1LaGWm6PSl_G3DANzZf004CQji_0beTxXEdohttAQecGfPQUdhU_0i91WQk33pZqubGFwpAxaobN57W7PblmCZMDzF-JFXDxHatlBZESdMo99-A=w600-h600-k-no" alt="Toldo retráctil sobre un jardín" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="dicen">
+  <div class="envolver">
+    <h2>Lo que dicen los clientes</h2>
+    <div class="citas">
+      <figure><blockquote>“Muy buen trabajo, cumplidores en tiempo y buenos precios. Muy prolijos.”</blockquote><figcaption>Alejandro, en Google</figcaption></figure>
+      <figure><blockquote>“Lo que busqué toda mi vida lo encontré en Soler Toldos. Me facilitó mi trabajo.”</blockquote><figcaption>José María, en Google</figcaption></figure>
+      <figure><blockquote>“Trabajo prolijo, buena atención.”</blockquote><figcaption>Reseña en Google</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="donde" id="donde">
+  <div class="envolver">
+    <h2>Dónde estamos</h2>
+    <div class="donde-grid">
+      <div>
+        <p class="estado-hoy" id="estado-hoy"><i></i><span>Horarios</span></p>
+        <ul class="semana" id="semana" aria-label="Horarios de la semana"></ul>
+        <p class="dir">Fabián Onsari 369, Wilde<span>Avellaneda, Buenos Aires</span></p>
+        <a class="btn" style="margin-top:12px" href="https://wa.me/5491130976988" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C8.9 3 3.1 8.78 3.1 15.9c0 2.28.6 4.5 1.73 6.45L3 29l6.83-1.79a12.9 12.9 0 0 0 6.2 1.58h.01c7.13 0 12.93-5.79 12.93-12.9S23.17 3 16.04 3Zm0 23.6h-.01a10.7 10.7 0 0 1-5.46-1.5l-.39-.23-4.05 1.06 1.08-3.95-.26-.4a10.66 10.66 0 0 1-1.64-5.68c0-5.9 4.82-10.71 10.74-10.71 5.92 0 10.73 4.8 10.73 10.71 0 5.9-4.82 10.7-10.74 10.7Zm5.89-8.02c-.32-.16-1.91-.94-2.2-1.05-.3-.1-.51-.16-.73.16-.21.32-.83 1.05-1.02 1.26-.19.21-.38.24-.7.08-.32-.16-1.36-.5-2.59-1.6-.96-.85-1.6-1.9-1.79-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.1-.21.05-.4-.03-.56-.08-.16-.73-1.75-1-2.4-.26-.62-.53-.54-.73-.55h-.62c-.21 0-.56.08-.86.4-.29.32-1.12 1.1-1.12 2.68 0 1.58 1.15 3.1 1.31 3.32.16.21 2.26 3.44 5.47 4.83.77.33 1.36.53 1.83.68.77.24 1.47.21 2.02.13.62-.09 1.91-.78 2.18-1.53.27-.75.27-1.4.19-1.53-.08-.13-.29-.21-.61-.37Z"/></svg>Escribinos</a>
+      </div>
+      <iframe class="mapa" title="Mapa: Fabián Onsari 369, Wilde" loading="lazy" src="https://www.google.com/maps?q=Soler%20Toldos%20y%20cortinas%20roller%2C%20Fabi%C3%A1n%20Onsari%20369%2C%20Wilde&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer><div class="envolver">
+  <span><b>SOLER</b> · Toldos y cortinas roller</span>
+  <span>Fabián Onsari 369, Wilde · Lunes a viernes 08:00 a 18:00 · Sábados 08:00 a 12:00</span>
+  <a class="wa-ico" href="https://wa.me/5491130976988" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C8.9 3 3.1 8.78 3.1 15.9c0 2.28.6 4.5 1.73 6.45L3 29l6.83-1.79a12.9 12.9 0 0 0 6.2 1.58h.01c7.13 0 12.93-5.79 12.93-12.9S23.17 3 16.04 3Zm0 23.6h-.01a10.7 10.7 0 0 1-5.46-1.5l-.39-.23-4.05 1.06 1.08-3.95-.26-.4a10.66 10.66 0 0 1-1.64-5.68c0-5.9 4.82-10.71 10.74-10.71 5.92 0 10.73 4.8 10.73 10.71 0 5.9-4.82 10.7-10.74 10.7Zm5.89-8.02c-.32-.16-1.91-.94-2.2-1.05-.3-.1-.51-.16-.73.16-.21.32-.83 1.05-1.02 1.26-.19.21-.38.24-.7.08-.32-.16-1.36-.5-2.59-1.6-.96-.85-1.6-1.9-1.79-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.1-.21.05-.4-.03-.56-.08-.16-.73-1.75-1-2.4-.26-.62-.53-.54-.73-.55h-.62c-.21 0-.56.08-.86.4-.29.32-1.12 1.1-1.12 2.68 0 1.58 1.15 3.1 1.31 3.32.16.21 2.26 3.44 5.47 4.83.77.33 1.36.53 1.83.68.77.24 1.47.21 2.02.13.62-.09 1.91-.78 2.18-1.53.27-.75.27-1.4.19-1.53-.08-.13-.29-.21-.61-.37Z"/></svg></a>
+</div></footer>
+
+<script>
+(function(){
+  var WA='5491130976988',f=document.getElementById('form-presu');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var q=f.querySelector('input[name=que]:checked').value,d=f.querySelector('input[name=donde]:checked').value;
+    var an=document.getElementById('ancho').value.trim(),al=document.getElementById('alto').value.trim(),n=document.getElementById('nombre').value.trim(),z=document.getElementById('zona').value.trim();
+    var msg='Hola! '+(n?'Soy '+n+'. ':'')+'Quiero un presupuesto de '+q+' para '+d+(z?', en '+z:'')+'.';
+    if(an||al)msg+=' Medidas aproximadas: '+(an||'?')+' de ancho x '+(al||'?')+'.';
+    msg+=' ¿Cuándo pueden venir a medir?';
+    window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank');
+  });
+
+  var dias=[['D','Domingo',null],['L','Lunes',[8,18]],['M','Martes',[8,18]],['M','Miércoles',[8,18]],['J','Jueves',[8,18]],['V','Viernes',[8,18]],['S','Sábado',[8,12]]];
+  function fh(h){var m=Math.round((h%1)*60),H=Math.floor(h);return (H<10?'0':'')+H+':'+(m<10?'0':'')+m}
+  var ahora=new Date(),hoy=ahora.getDay(),hr=ahora.getHours()+ahora.getMinutes()/60,sem=document.getElementById('semana');
+  [1,2,3,4,5,6,0].forEach(function(i){var d=dias[i],li=document.createElement('li');if(!d[2])li.className='no';if(i===hoy)li.className+=' hoy';
+    li.setAttribute('aria-label',d[1]+': '+(d[2]?fh(d[2][0])+' a '+fh(d[2][1])+' h':'cerrado'));
+    li.innerHTML='<b aria-hidden="true">'+d[0]+'</b><span aria-hidden="true">'+(d[2]?fh(d[2][0])+'<br>a<br>'+fh(d[2][1]):'—')+'</span>';sem.appendChild(li)});
+  var eh=document.getElementById('estado-hoy'),h=dias[hoy][2],txt;
+  if(h&&hr>=h[0]&&hr<h[1]){txt='Hoy abierto hasta las '+fh(h[1])+' h'}
+  else{eh.classList.add('cerrado');var k=hoy,c=0;if(h&&hr<h[0]){txt='Hoy abre a las '+fh(h[0])+' h'}else{do{k=(k+1)%7;c++}while(!dias[k][2]&&c<7);txt='Cerrado ahora · abre '+(c===1?'mañana':'el '+dias[k][1].toLowerCase())+' a las '+fh(dias[k][2][0])+' h'}}
+  eh.querySelector('span').textContent=txt;
+})();
+</script>
+</body>
+</html>
