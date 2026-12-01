@@ -128,7 +128,11 @@ h2{font-size:clamp(2rem,5.4vw,3.4rem)}
 .semana li.hoy span{color:#C9C9CB}
 .dir{margin:22px 0 0;font-weight:700}
 .dir span{display:block;font-weight:400;color:var(--piedra)}
-.mapa{width:100%;min-height:340px;height:100%;border:0}
+.zona{background:var(--carbon);color:#fff;padding:28px}
+.zona b{display:block;font-stretch:125%;font-weight:900;font-size:1.5rem;margin-bottom:14px}
+.zona ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.zona li{padding:10px 12px;border:1px solid #444;font-weight:600}
+.zona li:last-child{border-color:var(--rojo);color:#fff;background:var(--rojo)}
 
 footer{background:var(--carbon);color:#C9C9CB;padding:30px 0;font-size:.92rem}
 footer .envolver{display:flex;flex-wrap:wrap;gap:14px 30px;justify-content:space-between;align-items:center}
@@ -247,22 +251,25 @@ footer b{color:#fff;font-stretch:125%;letter-spacing:.08em}
 
 <section class="donde" id="donde">
   <div class="envolver">
-    <h2>Dónde estamos</h2>
+    <h2>Vamos a tu casa</h2>
     <div class="donde-grid">
       <div>
-        <p class="estado-hoy" id="estado-hoy"><i></i><span>Horarios</span></p>
-        <ul class="semana" id="semana" aria-label="Horarios de la semana"></ul>
-        <p class="dir">Fabián Onsari 369, Wilde<span>Avellaneda, Buenos Aires</span></p>
-        <a class="btn" style="margin-top:12px" href="https://wa.me/5491130976988" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C8.9 3 3.1 8.78 3.1 15.9c0 2.28.6 4.5 1.73 6.45L3 29l6.83-1.79a12.9 12.9 0 0 0 6.2 1.58h.01c7.13 0 12.93-5.79 12.93-12.9S23.17 3 16.04 3Zm0 23.6h-.01a10.7 10.7 0 0 1-5.46-1.5l-.39-.23-4.05 1.06 1.08-3.95-.26-.4a10.66 10.66 0 0 1-1.64-5.68c0-5.9 4.82-10.71 10.74-10.71 5.92 0 10.73 4.8 10.73 10.71 0 5.9-4.82 10.7-10.74 10.7Zm5.89-8.02c-.32-.16-1.91-.94-2.2-1.05-.3-.1-.51-.16-.73.16-.21.32-.83 1.05-1.02 1.26-.19.21-.38.24-.7.08-.32-.16-1.36-.5-2.59-1.6-.96-.85-1.6-1.9-1.79-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.1-.21.05-.4-.03-.56-.08-.16-.73-1.75-1-2.4-.26-.62-.53-.54-.73-.55h-.62c-.21 0-.56.08-.86.4-.29.32-1.12 1.1-1.12 2.68 0 1.58 1.15 3.1 1.31 3.32.16.21 2.26 3.44 5.47 4.83.77.33 1.36.53 1.83.68.77.24 1.47.21 2.02.13.62-.09 1.91-.78 2.18-1.53.27-.75.27-1.4.19-1.53-.08-.13-.29-.21-.61-.37Z"/></svg>Escribinos</a>
+        <p class="bajada" style="margin-top:0">No hace falta que te muevas: coordinamos por WhatsApp, vamos a medir y después volvemos a instalar. Trabajamos en casas, departamentos y comercios de Wilde y alrededores.</p>
+        <p class="estado-hoy" id="estado-hoy" style="margin-top:22px"><i></i><span>Horarios</span></p>
+        <ul class="semana" id="semana" aria-label="Horarios de atención"></ul>
+        <a class="btn" style="margin-top:22px" href="https://wa.me/5491130976988" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C8.9 3 3.1 8.78 3.1 15.9c0 2.28.6 4.5 1.73 6.45L3 29l6.83-1.79a12.9 12.9 0 0 0 6.2 1.58h.01c7.13 0 12.93-5.79 12.93-12.9S23.17 3 16.04 3Zm0 23.6h-.01a10.7 10.7 0 0 1-5.46-1.5l-.39-.23-4.05 1.06 1.08-3.95-.26-.4a10.66 10.66 0 0 1-1.64-5.68c0-5.9 4.82-10.71 10.74-10.71 5.92 0 10.73 4.8 10.73 10.71 0 5.9-4.82 10.7-10.74 10.7Zm5.89-8.02c-.32-.16-1.91-.94-2.2-1.05-.3-.1-.51-.16-.73.16-.21.32-.83 1.05-1.02 1.26-.19.21-.38.24-.7.08-.32-.16-1.36-.5-2.59-1.6-.96-.85-1.6-1.9-1.79-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.1-.21.05-.4-.03-.56-.08-.16-.73-1.75-1-2.4-.26-.62-.53-.54-.73-.55h-.62c-.21 0-.56.08-.86.4-.29.32-1.12 1.1-1.12 2.68 0 1.58 1.15 3.1 1.31 3.32.16.21 2.26 3.44 5.47 4.83.77.33 1.36.53 1.83.68.77.24 1.47.21 2.02.13.62-.09 1.91-.78 2.18-1.53.27-.75.27-1.4.19-1.53-.08-.13-.29-.21-.61-.37Z"/></svg>Coordinar una visita</a>
       </div>
-      <iframe class="mapa" title="Mapa: Fabián Onsari 369, Wilde" loading="lazy" src="https://www.google.com/maps?q=Soler%20Toldos%20y%20cortinas%20roller%2C%20Fabi%C3%A1n%20Onsari%20369%2C%20Wilde&output=embed"></iframe>
+      <div class="zona">
+        <b>Atención a domicilio</b>
+        <ul><li>Wilde</li><li>Sarandí</li><li>Domínico</li><li>Avellaneda</li><li>Bernal</li><li>Consultá por tu zona</li></ul>
+      </div>
     </div>
   </div>
 </section>
 
 <footer><div class="envolver">
   <span><b>SOLER</b> · Toldos y cortinas roller</span>
-  <span>Fabián Onsari 369, Wilde · Lunes a viernes 08:00 a 18:00 · Sábados 08:00 a 12:00</span>
+  <span>Atención a domicilio en Wilde y alrededores · Lunes a viernes 08:00 a 18:00 · Sábados 08:00 a 12:00</span>
   <a class="wa-ico" href="https://wa.me/5491130976988" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C8.9 3 3.1 8.78 3.1 15.9c0 2.28.6 4.5 1.73 6.45L3 29l6.83-1.79a12.9 12.9 0 0 0 6.2 1.58h.01c7.13 0 12.93-5.79 12.93-12.9S23.17 3 16.04 3Zm0 23.6h-.01a10.7 10.7 0 0 1-5.46-1.5l-.39-.23-4.05 1.06 1.08-3.95-.26-.4a10.66 10.66 0 0 1-1.64-5.68c0-5.9 4.82-10.71 10.74-10.71 5.92 0 10.73 4.8 10.73 10.71 0 5.9-4.82 10.7-10.74 10.7Zm5.89-8.02c-.32-.16-1.91-.94-2.2-1.05-.3-.1-.51-.16-.73.16-.21.32-.83 1.05-1.02 1.26-.19.21-.38.24-.7.08-.32-.16-1.36-.5-2.59-1.6-.96-.85-1.6-1.9-1.79-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.1-.21.05-.4-.03-.56-.08-.16-.73-1.75-1-2.4-.26-.62-.53-.54-.73-.55h-.62c-.21 0-.56.08-.86.4-.29.32-1.12 1.1-1.12 2.68 0 1.58 1.15 3.1 1.31 3.32.16.21 2.26 3.44 5.47 4.83.77.33 1.36.53 1.83.68.77.24 1.47.21 2.02.13.62-.09 1.91-.78 2.18-1.53.27-.75.27-1.4.19-1.53-.08-.13-.29-.21-.61-.37Z"/></svg></a>
 </div></footer>
 
@@ -286,8 +293,8 @@ footer b{color:#fff;font-stretch:125%;letter-spacing:.08em}
     li.setAttribute('aria-label',d[1]+': '+(d[2]?fh(d[2][0])+' a '+fh(d[2][1])+' h':'cerrado'));
     li.innerHTML='<b aria-hidden="true">'+d[0]+'</b><span aria-hidden="true">'+(d[2]?fh(d[2][0])+'<br>a<br>'+fh(d[2][1]):'—')+'</span>';sem.appendChild(li)});
   var eh=document.getElementById('estado-hoy'),h=dias[hoy][2],txt;
-  if(h&&hr>=h[0]&&hr<h[1]){txt='Hoy abierto hasta las '+fh(h[1])+' h'}
-  else{eh.classList.add('cerrado');var k=hoy,c=0;if(h&&hr<h[0]){txt='Hoy abre a las '+fh(h[0])+' h'}else{do{k=(k+1)%7;c++}while(!dias[k][2]&&c<7);txt='Cerrado ahora · abre '+(c===1?'mañana':'el '+dias[k][1].toLowerCase())+' a las '+fh(dias[k][2][0])+' h'}}
+  if(h&&hr>=h[0]&&hr<h[1]){txt='Hoy atendemos hasta las '+fh(h[1])+' h'}
+  else{eh.classList.add('cerrado');var k=hoy,c=0;if(h&&hr<h[0]){txt='Hoy atendemos desde las '+fh(h[0])+' h'}else{do{k=(k+1)%7;c++}while(!dias[k][2]&&c<7);txt='Ahora no atendemos · volvemos '+(c===1?'mañana':'el '+dias[k][1].toLowerCase())+' a las '+fh(dias[k][2][0])+' h'}}
   eh.querySelector('span').textContent=txt;
 })();
 </script>
